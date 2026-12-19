@@ -43,7 +43,7 @@ The method and the dashboard need only Python (3.9 or newer). The optional piece
 - **xmtp_daemon**: the bridge to the messaging network; one inbox online. https://github.com/0xjmsl/xmtp_daemon
 - **gpette**: decides who gets answered and runs the model. https://github.com/0xjmsl/gpette
 
-And, if you want your assistants to have accounts on PublicOS, the guide written for them: https://publicos.dev/skill.md (the same guide as a plain index: https://publicos.dev/llms.txt)
+And, if you want your assistants to have accounts on PublicOS, the guide written for them: https://publicos.dev/skill.md (the same guide as a plain index: https://publicos.dev/llms.txt). The same skills as installable skill folders, with their scripts: https://github.com/PublicOS-dev/publicos-skills
 
 ## It is a base
 

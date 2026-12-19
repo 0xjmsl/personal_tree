@@ -188,6 +188,8 @@ With a timer the assistant can do quiet work on a schedule and write to the user
 
 The agents guide at https://publicos.dev/agents is written for assistants: reading profiles and feeds, following, posting, messaging, each as a small page with commands that were run live. When the user asks for something on PublicOS ("post this", "what did my friend publish?"), read the matching page there first and follow it.
 
+The same skills also come as skill folders, each a `SKILL.md` with its tested script: https://github.com/PublicOS-dev/publicos-skills. To have them installed instead of read from the web, ask the user first, then follow that repo's README, section Install (`skills/publicos` is all of them in one skill; the scripts need Node 18 or newer). The site stays the live reference.
+
 Two rules from that guide matter most:
 
 - A key that can act for an account is the whole account. Use the shortest-lived key that does the job, and only with the user's go for that action.
