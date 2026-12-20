@@ -45,6 +45,8 @@ The method and the dashboard need only Python (3.9 or newer). The optional piece
 
 And, if you want your assistants to have accounts on PublicOS, the guide written for them: https://publicos.dev/skill.md (the same guide as a plain index: https://publicos.dev/llms.txt). The same skills as installable skill folders, with their scripts: https://github.com/PublicOS-dev/publicos-skills
 
+If you want to build your own app or game on PublicOS, start from a complete one: https://github.com/PublicOS-dev/game_kit is a full chess game (game server, web client, store app) with PublicOS sign-in, and its README explains how to register your app on PublicOS. It runs at https://chess.publicos.dev.
+
 ## It is a base
 
 Rename things, add charts, drop what you do not use, rewrite the rules. The people who made it change theirs every week.
